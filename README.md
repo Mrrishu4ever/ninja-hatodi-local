@@ -1,89 +1,56 @@
-# The Last Call: Ninja & Hatodi
-### Ek Adhoori Dastaan-e-Ishq
+# 🎬 The Last Call: Ninja & Hatodi
+### *Ek Adhoori Dastaan-e-Ishq*
 
-A world-class cinematic scrollytelling webpage for a personal love story, built with React + Vite + Tailwind CSS + Framer Motion.
-
----
-
-## Features
-
-- Bilingual content (Hinglish + English) with a live **EN / HI / BOTH** language toggle
-- Cinematic color arc: warm amber-gold → cold desaturated slate → near-black ash, as the story darkens
-- Framer Motion scroll-triggered reveals and staggered sher (couplet) animations
-- Ambient gold particle dust motes in warm acts, disappearing in the breakup act
-- CSS RGB glitch effect on Act IV title
-- Scroll progress bar (amber line at the top of the viewport)
-- `prefers-reduced-motion` respected throughout
-- Fully responsive, keyboard accessible
-- Song buttons (♪ suno) linking to YouTube searches — no audio hosted
+A world-class, cinematic scrollytelling web experience crafted to narrate a deeply personal love story. Built with React, Vite, Tailwind CSS v4, and Framer Motion, it blends modern design aesthetics with the timeless soul of Urdu shayari.
 
 ---
 
-## Tech Stack
+## 🚀 Live Deployment
 
-| Tool | Purpose |
-|------|---------|
-| React 18 | UI framework |
-| Vite 6 | Dev server & bundler |
-| Tailwind CSS v4 | Styling |
-| Framer Motion | Animations |
-| Cormorant Garamond | Serif title / act opener font |
-| Crimson Text | Prose body font |
-| Noto Nastaliq Urdu | Hinglish couplet font |
-| Inter | UI chrome font |
+The project is fully compiled, optimized, and deployed globally:
+🔗 **Live Link:** [https://ninja-hatodi-local.vercel.app](https://ninja-hatodi-local.vercel.app)
 
 ---
 
-## Getting Started
+## ✨ Cinematic Features
 
-### Prerequisites
-- **Node.js** 18 or later — [nodejs.org](https://nodejs.org)
-- **npm** 9+ (comes with Node) or **pnpm** / **yarn**
-
-### Install & Run
-
-```bash
-# 1. Install dependencies
-npm install
-
-# 2. Start dev server
-npm run dev
-```
-
-Then open **http://localhost:5173** in your browser.
-
-### Build for Production
-
-```bash
-npm run build
-npm run preview   # preview the production build locally
-```
-
-The built files will be in the `dist/` folder — drop them on any static host (Netlify, Vercel, GitHub Pages, etc.).
+- 🌐 **Bilingual Experience:** Seamless content delivery in Hinglish and English with a responsive **EN / HI / BOTH** live language toggle mode.
+- 🎨 **Dynamic Color Arc:** Visual emotion tracking that shifts from warm amber-golds to cold desaturated slates, and finally near-black ash as the narrative transitions.
+- 🎭 **Framer Motion Sorcery:** Staggered text reveals, scroll-triggered section transitions, and elegant animations tailored for poetic *shers* (couplets).
+- 🌌 **Ambient Particle Field:** Immersive gold dust particles floating in the background during warmer acts, which dissipate dynamically as the mood darkens.
+- ⚡ **Glitch Typography:** Custom CSS RGB-split glitch interaction designed specifically for the climax in Act IV.
+- 🏎️ **Performance Optimized:** Clean code splitting via Vite, responsive layout grids, keyboard accessibility, and respect for `prefers-reduced-motion` settings.
 
 ---
 
-## Project Structure
+## 🛠️ Tech Stack
 
-```
+| Layer | Technology | Purpose |
+| :--- | :--- | :--- |
+| **Framework** | React 18 | Declarative component architecture |
+| **Bundler** | Vite 6 | Ultra-fast HMR and production tree-shaking |
+| **Styling** | Tailwind CSS v4 | Native utility-first UI building & theme management |
+| **Animation** | Framer Motion | Fluid scroll-linked micro-interactions & orchestrations |
+| **Typography** | Google Fonts | *Cormorant Garamond* (Serif titles), *Crimson Text* (Prose), *Noto Nastaliq Urdu* (Shayari) |
+
+---
+
+## 📁 Architecture & Structure
+
+```text
 src/
-├── App.tsx                      # Router root
-├── index.css                    # Theme variables + Google Fonts
-├── main.tsx                     # Entry point
+├── App.tsx                  # Application core & router configuration
+├── index.css                # Base Tailwind layer, variables & font declarations
+├── main.tsx                 # Client entry point
 ├── pages/
-│   ├── StoryPage.tsx            # Full cinematic story page
-│   └── not-found.tsx            # 404 page
+│   ├── StoryPage.tsx        # Main full-screen scrollytelling experience
+│   └── not-found.tsx        # Custom fallback 404 router screen
 └── components/
-    ├── ActSection.tsx           # Scroll-animated section wrapper
-    ├── GlitchTitle.tsx          # RGB-glitch CSS title for Act IV
-    ├── LanguageToggle.tsx       # EN / HI / BOTH context + pill toggle
-    ├── ParticleField.tsx        # Ambient gold dust motes
-    ├── ScrollProgress.tsx       # Top progress bar
-    ├── Sher.tsx                 # Poetic couplet + prose components
-    ├── SongButton.tsx           # YouTube search link buttons
-    └── ui/                      # Radix-based shadcn/ui primitives
-```
-
----
-
-*This page is a personal creative narrative — a love story told in the spirit of Urdu shayari, honoring real moments between real people. Names are used with love and care. This is not journalism; it is memory shaped into poetry.*
+    ├── ActSection.tsx       # Motion wrapper for section scroll tracking
+    ├── GlitchTitle.tsx      # RGB chromatic aberration text effect component
+    ├── LanguageToggle.tsx   # Global state provider and switch UI pill
+    ├── ParticleField.tsx    # Lightweight canvas gold dust effect
+    ├── ScrollProgress.tsx   # Top viewport viewport reading indicator
+    ├── Sher.tsx             # Typographic layouts for poetry and narrative prose
+    ├── SongButton.tsx       # External link abstraction tracking localized audio intents
+    └── ui/                  # Component library design tokens (Shadcn primitives)
